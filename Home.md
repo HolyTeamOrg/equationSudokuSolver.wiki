@@ -1,4 +1,4 @@
 Welcome to the equationSudokuSolver wiki!
 
-Que cosas. Leer sobre markdown anda 
+Para leer sobre markdown
 https://guides.github.com/features/mastering-markdown/
